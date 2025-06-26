@@ -1,0 +1,13 @@
+.idea/compiler.xml
+.idea/encodings.xml
+.idea/jarRepositories.xml
+.idea/misc.xml
+.idea/vcs.xml
+target/classes/application.properties
+target/classes/com/example/javaactuatorprometheushealthcheck/CustomHealthIndicator.class
+target/classes/com/example/javaactuatorprometheushealthcheck/JavaActuatorPrometheusHealthCheckApplication.class
+target/java-actuator-prometheus-healthcheck-0.0.1-SNAPSHOT.jar
+target/java-actuator-prometheus-healthcheck-0.0.1-SNAPSHOT.jar.original
+target/maven-archiver/pom.properties
+/target
+/.idea
